@@ -1,0 +1,17 @@
+{
+  "name": "koa-visor",
+  "version": "0.0.0",
+  "private": true,
+  "license": "Apache-2.0",
+  "description": "Rich document viewer: one render pipeline for a hub, a standalone app with a CLI and shareable docs sites.",
+  "type": "module",
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "test": "node --test packages/*/test/*.test.mjs"
+  },
+  "devDependencies": {
+    "jsdom": "31.3.0"
+  }
+}

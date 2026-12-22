@@ -1,0 +1,91 @@
+{
+  "title": "Clinic booking (invented)",
+  "parts": [
+    {
+      "id": "calendar",
+      "name": "Calendar",
+      "size": 5
+    },
+    {
+      "id": "booking",
+      "name": "Booking page",
+      "size": 4
+    },
+    {
+      "id": "patients",
+      "name": "Patient records",
+      "size": 4
+    },
+    {
+      "id": "desk",
+      "name": "Front desk",
+      "size": 3
+    },
+    {
+      "id": "reminders",
+      "name": "Reminders",
+      "size": 2
+    },
+    {
+      "id": "billing",
+      "name": "Billing",
+      "size": 2
+    }
+  ],
+  "edges": [
+    {
+      "from": "booking",
+      "to": "calendar"
+    },
+    {
+      "from": "booking",
+      "to": "patients"
+    },
+    {
+      "from": "desk",
+      "to": "calendar"
+    },
+    {
+      "from": "desk",
+      "to": "patients"
+    },
+    {
+      "from": "reminders",
+      "to": "booking",
+      "kind": "event"
+    },
+    {
+      "from": "billing",
+      "to": "patients"
+    },
+    {
+      "from": "billing",
+      "to": "desk",
+      "kind": "soft"
+    }
+  ],
+  "roles": [
+    {
+      "id": "receptionist",
+      "name": "Receptionist",
+      "parts": [
+        "desk",
+        "calendar",
+        "booking"
+      ]
+    },
+    {
+      "id": "accountant",
+      "name": "Accountant",
+      "parts": [
+        "billing"
+      ]
+    }
+  ],
+  "gaps": [
+    {
+      "name": "Waiting list",
+      "part": "calendar"
+    }
+  ]
+}

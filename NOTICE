@@ -1,0 +1,14 @@
+koa-visor
+Copyright 2026 Miguel Valencia
+
+koa-visor is part of KOA, maintained by KOA Labs — https://koalabs.ai
+
+This product includes software developed as part of the KOA project
+(https://github.com/koalabs-ai/koa).
+
+Third-party components used by @koa-visor/core and @koa-visor/maqueta (not modified, installed from npm):
+- three 0.186.0, MIT License (maqueta)
+- marked 18.0.5, MIT License
+- js-yaml 5.6.1, MIT License
+- DOMPurify 3.4.12, dual licensed MPL-2.0 or Apache-2.0 (used here under Apache-2.0)
+Development only: jsdom 31.3.0, MIT License

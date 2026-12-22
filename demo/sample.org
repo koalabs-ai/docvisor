@@ -1,0 +1,32 @@
+#+TITLE: Garden notes (invented)
+#+AUTHOR: demo
+
+* Garden notes
+
+Sample org document: headings, lists and a table, all invented.
+
+** Beds
+
+- Bed A: tomatoes and basil
+- Bed B: lettuce, three successive sowings
+- Bed C: left fallow this season
+
+** Watering
+
+- Every morning before eight
+- Deep soak twice a week in summer
+- Rain barrel covers roughly half the week
+
+** Harvest log
+
+| Month    | Bed | Harvest      |
+|----------+-----+--------------|
+| June     | A   | 4 kg tomatoes |
+| July     | A   | 9 kg tomatoes |
+| July     | B   | 3 kg lettuce  |
+| August   | B   | 5 kg lettuce  |
+
+* Next season
+
+- Rotate bed A to legumes
+- Add shade cloth over bed B

@@ -1,0 +1,20 @@
+{
+  "title": "A small bakery (invented)",
+  "parts": [
+    { "id": "shop", "name": "Shop", "size": 5 },
+    { "id": "orders", "name": "Orders", "size": 4 },
+    { "id": "oven", "name": "Oven plan", "size": 3 },
+    { "id": "stock", "name": "Stock", "size": 2 },
+    { "id": "delivery", "name": "Delivery", "size": 2 }
+  ],
+  "edges": [
+    { "from": "orders", "to": "shop" },
+    { "from": "stock", "to": "shop" },
+    { "from": "oven", "to": "orders" },
+    { "from": "delivery", "to": "orders" },
+    { "from": "oven", "to": "stock", "kind": "soft" },
+    { "from": "delivery", "to": "oven", "kind": "event" }
+  ],
+  "roles": [{ "id": "baker", "name": "Baker", "parts": ["oven", "stock"] }],
+  "gaps": [{ "name": "Online orders" }]
+}

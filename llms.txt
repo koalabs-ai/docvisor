@@ -1,0 +1,10 @@
+# koa-visor
+
+> Rich document viewer: one render pipeline for a web app, a CLI and a 3D model engine. Early, private, unpublished.
+
+- [README](README.md): what it is, packages, install and demo
+- [Formats](docs/formats.md): each format and whether it is verified by a test
+- [FAQ](docs/faq.md): questions for people and for agents
+- [Blocks](docs/blocks.md): the koa-* fenced block kinds
+- [The .koa format](docs/formats/koa.md): the op-table format; never executed
+- [AGENTS](AGENTS.md): rules for agents working here

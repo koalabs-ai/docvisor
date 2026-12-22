@@ -1,0 +1,97 @@
+{
+  "title": "A small API (invented)",
+  "parts": [
+    {
+      "id": "database",
+      "name": "Database",
+      "size": 5
+    },
+    {
+      "id": "service",
+      "name": "Service layer",
+      "size": 4
+    },
+    {
+      "id": "gateway",
+      "name": "Gateway",
+      "size": 4
+    },
+    {
+      "id": "auth",
+      "name": "Sign-in",
+      "size": 3
+    },
+    {
+      "id": "queue",
+      "name": "Job queue",
+      "size": 2
+    },
+    {
+      "id": "worker",
+      "name": "Worker",
+      "size": 2
+    },
+    {
+      "id": "cache",
+      "name": "Cache",
+      "size": 1
+    }
+  ],
+  "edges": [
+    {
+      "from": "service",
+      "to": "database"
+    },
+    {
+      "from": "gateway",
+      "to": "service"
+    },
+    {
+      "from": "gateway",
+      "to": "auth"
+    },
+    {
+      "from": "auth",
+      "to": "database"
+    },
+    {
+      "from": "service",
+      "to": "cache",
+      "kind": "soft"
+    },
+    {
+      "from": "service",
+      "to": "queue",
+      "kind": "event"
+    },
+    {
+      "from": "worker",
+      "to": "queue"
+    },
+    {
+      "from": "worker",
+      "to": "database"
+    }
+  ],
+  "roles": [
+    {
+      "id": "operator",
+      "name": "Operator",
+      "parts": [
+        "gateway",
+        "queue",
+        "worker"
+      ]
+    }
+  ],
+  "gaps": [
+    {
+      "name": "Rate limits",
+      "part": "gateway"
+    },
+    {
+      "name": "Backups",
+      "part": "database"
+    }
+  ]
+}

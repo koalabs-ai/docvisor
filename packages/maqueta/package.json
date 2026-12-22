@@ -1,0 +1,17 @@
+{
+  "name": "@koa-visor/maqueta",
+  "version": "0.0.0",
+  "private": true,
+  "license": "Apache-2.0",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "bin": {
+    "maqueta": "./bin/still.mjs"
+  },
+  "dependencies": {
+    "three": "0.186.0"
+  }
+}
